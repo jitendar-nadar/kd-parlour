@@ -1,13 +1,14 @@
 /** Studio copy, prices, and contact details. Change these before publishing. */
 export const studio = {
-  name: "KD Parlour",
-  mark: "KD",
+  name: "Kaldhar",
+  mark: "Ka",
+  tagline: "Signature beauty studio",
   owner: "Kalaiarasi",
   place: "Tirunelveli, Tamil Nadu",
-  established: "2016",
+  established: "2026",
   phoneDisplay: "+91 90000 00000",
   phoneTel: "+919000000000",
-  email: "hello@kdparlour.example",
+  email: "hello@kaldhar.example",
   /**
    * WhatsApp number, digits only, with country code.
    * Example: "919000000000". Leave blank to hide the WhatsApp button.
@@ -178,7 +179,7 @@ export const gallery = [
   },
   {
     src: "/images/parlour-interior.jpg",
-    alt: "Blush velvet chairs and brass mirrors inside KD Parlour",
+    alt: "Blush velvet chairs and brass mirrors inside Kaldhar",
     caption: "The room",
     ratio: "16 / 9",
   },

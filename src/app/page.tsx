@@ -13,22 +13,18 @@ export default function Home() {
       <main id="content">
         <section className="hero shell" id="top">
           <div className="hero-copy">
-            <p className="kicker rise d1">
-              {studio.place} · Est. {studio.established}
-            </p>
+            <p className="kicker rise d1">{studio.tagline}</p>
             <h1>
               <span className="line">
-                <span>A quiet room</span>
+                <span>Your beauty,</span>
               </span>
               <span className="line">
-                <span>for colour, cut,</span>
-              </span>
-              <span className="line">
-                <span>
-                  and <em>ceremony.</em>
-                </span>
+                <span>our passion</span>
               </span>
             </h1>
+            <p className="place-line rise d2">
+              {studio.place} · Est. {studio.established}
+            </p>
             <p className="lede rise d2">
               Makeup, hair, mehendi, and skin, in a studio that books by appointment. Come for a Tuesday
               facial, or the morning of the wedding.
@@ -82,7 +78,7 @@ export default function Home() {
               <p className="kicker">01 — The studio</p>
               <h2>Still a small room, on purpose.</h2>
               <p className="lede">
-                KD Parlour opened in {studio.established} in {studio.place}.
+                {studio.name} opened in {studio.established} in {studio.place}.
                 The mirrors are brass, the chairs are blush, and the morning book holds one bride.
               </p>
               <p className="lede second">
@@ -90,7 +86,10 @@ export default function Home() {
                 patch test. A lip chosen at the trial is the lip on the wedding morning.
               </p>
               <div className="stats">
-                <Stat value={10} label="Years in Tirunelveli" />
+                <div className="stat">
+                  <strong>{studio.established}</strong>
+                  <span>Opened in Tirunelveli</span>
+                </div>
                 <Stat value={8} label="Artists in the room" />
                 <Stat value={6} label="Days open each week" />
               </div>
@@ -98,7 +97,7 @@ export default function Home() {
             <figure className="about-photo reveal">
               <Image
                 src="/images/parlour-interior.jpg"
-                alt="Blush velvet chairs and brass mirrors inside KD Parlour"
+                alt="Blush velvet chairs and brass mirrors inside Kaldhar"
                 fill
                 sizes="(max-width: 900px) 100vw, 50vw"
               />
@@ -237,7 +236,9 @@ export default function Home() {
           <div>
             <span className="mark">{studio.mark}</span>
             <strong>{studio.name}</strong>
-            <p>Beauty atelier · Est. {studio.established}</p>
+            <p className="footer-tag">
+              {studio.tagline} · Est. {studio.established}
+            </p>
           </div>
           <address>
             {studio.address.map((line) => (
@@ -251,8 +252,8 @@ export default function Home() {
             <a href="#visit">Visit</a>
           </nav>
         </div>
-        <p className="watermark">Parlour</p>
-        <p className="legal">© 2026 {studio.mark} by {studio.owner}</p>
+        <p className="watermark">{studio.name}</p>
+        <p className="legal">© 2026 {studio.name} by {studio.owner}</p>
       </footer>
     </>
   );

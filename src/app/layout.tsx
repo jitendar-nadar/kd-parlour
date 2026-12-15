@@ -17,13 +17,13 @@ const sans = Outfit({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: "KD Parlour · Beauty atelier in Tirunelveli",
+  title: "Kaldhar · Signature beauty studio in Tirunelveli",
   description:
-    "Makeup, hair, mehendi, and skin at KD Parlour, a small studio in Tirunelveli, Tamil Nadu. Appointments Tuesday to Sunday.",
+    "Your beauty, our passion. Makeup, hair, mehendi, and skin at Kaldhar in Tirunelveli, Tamil Nadu.",
   openGraph: {
-    title: "KD Parlour",
-    description: "A quiet room for colour, cut, and ceremony.",
-    images: [{ url: "/images/hero-portrait.jpg", alt: "Portrait from KD Parlour" }],
+    title: "Kaldhar",
+    description: "Signature beauty studio. Your beauty, our passion.",
+    images: [{ url: "/images/hero-portrait.jpg", alt: "Portrait from Kaldhar" }],
   },
 };
 

@@ -48,7 +48,7 @@ function mailHref(data: FormState) {
 
 function whatsAppHref(data: FormState) {
   if (!studio.whatsapp) return "";
-  const text = `Hello KD Parlour, I would like to book ${data.service} on ${prettyDate(data.date)}. My name is ${data.name}. Phone: ${data.phone}.${data.note ? ` Note: ${data.note}` : ""}`;
+  const text = `Hello ${studio.name}, I would like to book ${data.service} on ${prettyDate(data.date)}. My name is ${data.name}. Phone: ${data.phone}.${data.note ? ` Note: ${data.note}` : ""}`;
   return `https://wa.me/${studio.whatsapp}?text=${encodeURIComponent(text)}`;
 }
 
