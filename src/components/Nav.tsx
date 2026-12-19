@@ -4,8 +4,9 @@ import { useEffect, useState } from "react";
 import { studio } from "@/lib/content";
 
 const links = [
-  ["Atelier", "#atelier"],
+  ["About", "#atelier"],
   ["Menu", "#menu"],
+  ["Jewellery", "#jewellery"],
   ["Gallery", "#gallery"],
   ["Visit", "#visit"],
 ] as const;

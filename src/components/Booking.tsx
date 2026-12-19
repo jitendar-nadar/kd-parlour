@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { services, studio } from "@/lib/content";
+import { jewellery, services, studio } from "@/lib/content";
 
 type FormState = {
   name: string;
@@ -31,6 +31,20 @@ function prettyDate(iso: string) {
 function isMonday(iso: string) {
   const [year, month, day] = iso.split("-").map(Number);
   return new Date(year, month - 1, day).getDay() === 1;
+}
+
+function indianMobileDigits(raw: string) {
+  const trimmed = raw.trim();
+  if (!trimmed || !/^\+?[\d\s()-]+$/.test(trimmed)) return null;
+  let digits = trimmed.replace(/\D/g, "");
+  if (digits.length === 12 && digits.startsWith("91")) digits = digits.slice(2);
+  else if (digits.length === 11 && digits.startsWith("0")) digits = digits.slice(1);
+  if (!/^[6-9]\d{9}$/.test(digits)) return null;
+  return digits;
+}
+
+function formatIndianMobile(digits: string) {
+  return `+91 ${digits.slice(0, 5)} ${digits.slice(5)}`;
 }
 
 function mailHref(data: FormState) {
@@ -75,13 +89,19 @@ export function Booking() {
     event.preventDefault();
     const next: Record<string, string> = {};
     if (form.name.trim().length < 2) next.name = "Add the name for the booking.";
-    if (form.phone.replace(/\D/g, "").length < 10) next.phone = "Add a phone number with at least 10 digits.";
+    const mobile = indianMobileDigits(form.phone);
+    if (!mobile) next.phone = "Enter a valid Indian mobile number.";
     if (!form.service) next.service = "Choose a service.";
     if (!form.date) next.date = "Choose a day.";
-    else if (isMonday(form.date)) next.date = "The studio is closed on Mondays.";
+    else if (isMonday(form.date)) next.date = "Bookings are closed on Mondays.";
     setErrors(next);
-    if (Object.keys(next).length > 0) return;
-    setSent({ ...form, name: form.name.trim(), note: form.note.trim() });
+    if (Object.keys(next).length > 0 || !mobile) return;
+    setSent({
+      ...form,
+      name: form.name.trim(),
+      phone: formatIndianMobile(mobile),
+      note: form.note.trim(),
+    });
   }
 
   if (sent) {
@@ -91,8 +111,8 @@ export function Booking() {
         <p className="kicker">Request ready</p>
         <h3>{sent.name}, the note for {sent.service} is ready.</h3>
         <p className="lede">
-          {prettyDate(sent.date)} · {sent.phone}. This page does not store the request. Email or call the studio
-          to hold the chair.
+          {prettyDate(sent.date)} · {sent.phone}. This page does not store the request. Email or call the
+          studio to hold the sitting.
         </p>
         <div className="confirm-actions">
           <a className="btn" href={mailHref(sent)}>
@@ -142,8 +162,10 @@ export function Booking() {
             id="book-phone"
             name="phone"
             type="tel"
-            autoComplete="tel"
+            autoComplete="tel-national"
             inputMode="tel"
+            maxLength={16}
+            placeholder="98765 43210 or +91 98765 43210"
             value={form.phone}
             aria-invalid={Boolean(errors.phone)}
             onChange={(event) => update("phone", event.target.value)}
@@ -160,11 +182,20 @@ export function Booking() {
             onChange={(event) => update("service", event.target.value)}
           >
             <option value="">Choose a service</option>
-            {services.map((service) => (
-              <option key={service.name} value={service.name}>
-                {service.name}
-              </option>
-            ))}
+            <optgroup label="Beauty">
+              {services.map((service) => (
+                <option key={service.name} value={service.name}>
+                  {service.name}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="Imitation jewellery">
+              {jewellery.map((item) => (
+                <option key={item.name} value={item.name}>
+                  {item.name}
+                </option>
+              ))}
+            </optgroup>
           </select>
           {errors.service ? <span className="field-error">{errors.service}</span> : null}
         </label>
@@ -188,14 +219,14 @@ export function Booking() {
             name="note"
             rows={3}
             maxLength={400}
-            placeholder="A trial, a party, a wedding date…"
+            placeholder="A wedding date, a function, or an imitation jewellery request…"
             value={form.note}
             onChange={(event) => update("note", event.target.value)}
           />
         </label>
       </div>
       <button className="btn submit" type="submit">
-        Request a chair
+        Request a sitting
       </button>
     </form>
   );

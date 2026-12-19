@@ -39,7 +39,7 @@ export function Gallery() {
       <div className="mosaic">
         {gallery.map((item, index) => (
           <button
-            key={item.src}
+            key={item.caption}
             type="button"
             className="tile reveal"
             style={{ aspectRatio: item.ratio, animationDelay: `${(index % 4) * 80}ms` }}

@@ -157,6 +157,17 @@ h2 {
   margin-bottom: 2.2rem;
 }
 
+.menu-section .section-head {
+  display: grid;
+  grid-template-columns: minmax(22rem, 1.35fr) minmax(16rem, 0.85fr);
+  align-items: end;
+}
+
+.menu-section .section-head .lede {
+  max-width: 28rem;
+  justify-self: end;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -714,6 +725,47 @@ h2 {
   font-size: 0.92rem;
 }
 
+.jewellery-section {
+  background: linear-gradient(180deg, transparent, rgba(154, 117, 80, 0.08) 18%, transparent);
+}
+
+.jewellery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.jewellery-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-height: 250px;
+  padding: 1.45rem 1.35rem 1.35rem;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: rgba(251, 247, 242, 0.78);
+}
+
+.jewellery-card h3 {
+  font-size: clamp(1.9rem, 3vw, 2.4rem);
+  line-height: 1;
+}
+
+.jewellery-card p {
+  color: var(--ink-soft);
+}
+
+.jewellery-card .price {
+  margin-top: auto;
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.jewellery-card a {
+  color: var(--rose-deep);
+  font-size: 0.92rem;
+}
+
 .packages,
 .quotes {
   display: grid;
@@ -905,6 +957,30 @@ h2 {
   background: transparent;
 }
 
+.faq {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(251, 247, 242, 0.78);
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.15;
+}
+
+.faq-item p {
+  margin-top: 0.7rem;
+  color: var(--ink-soft);
+}
+
 .book-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
@@ -974,8 +1050,17 @@ textarea:focus {
   font-weight: 400;
 }
 
+.form-error {
+  margin: 1rem 0 0;
+}
+
 .submit {
   margin-top: 1.3rem;
+}
+
+.submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
 }
 
 .confirm h3 {
@@ -1209,6 +1294,7 @@ address {
   .about,
   .menu-layout,
   .book-grid,
+  .jewellery-grid,
   .packages,
   .quotes,
   .footer-grid {
@@ -1261,9 +1347,16 @@ address {
     columns: 2;
   }
 
-  .section-head {
+  .section-head,
+  .menu-section .section-head {
+    display: flex;
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .menu-section .section-head .lede {
+    max-width: 38rem;
+    justify-self: start;
   }
 }
 
@@ -1323,6 +1416,7 @@ address {
   }
 
   .form-grid,
+  .jewellery-grid,
   .packages,
   .quotes {
     grid-template-columns: 1fr;

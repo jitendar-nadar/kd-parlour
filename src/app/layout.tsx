@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
+import { seoDescription, seoTitle, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 const display = Cormorant_Garamond({
@@ -16,20 +17,46 @@ const sans = Outfit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: "Kaldhar · Signature beauty studio in Tirunelveli",
-  description:
-    "Your beauty, our passion. Makeup, hair, mehendi, and skin at Kaldhar in Tirunelveli, Tamil Nadu.",
+  metadataBase: new URL(siteUrl),
+  title: seoTitle,
+  description: seoDescription,
+  applicationName: "Kaldhar",
+  authors: [{ name: "Kalaiarasi" }],
+  creator: "Kalaiarasi",
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "Kaldhar",
-    description: "Signature beauty studio. Your beauty, our passion.",
-    images: [{ url: "/images/hero-portrait.jpg", alt: "Portrait from Kaldhar" }],
+    type: "website",
+    locale: "en_IN",
+    url: "/",
+    siteName: "Kaldhar",
+    title: seoTitle,
+    description: seoDescription,
+    images: [{ url: "/images/hero-portrait.jpg", alt: "Bridal and salon makeup from Kaldhar in Valliyur" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: seoTitle,
+    description: seoDescription,
+    images: ["/images/hero-portrait.jpg"],
   },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable}`}>
+    <html lang="en-IN" className={`${display.variable} ${sans.variable}`}>
       <body>
         <a className="skip" href="#content">
           Skip to content
