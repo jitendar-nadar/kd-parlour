@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: seoTitle,
   description: seoDescription,
-  applicationName: "Kaldhar",
+  applicationName: "KAVÉRA",
   authors: [{ name: "Kalaiarasi" }],
   creator: "Kalaiarasi",
   alternates: {
@@ -41,10 +41,10 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "/",
-    siteName: "Kaldhar",
+    siteName: "KAVÉRA",
     title: seoTitle,
     description: seoDescription,
-    images: [{ url: "/images/hero-portrait.jpg", alt: "Bridal and salon makeup from Kaldhar in Valliyur" }],
+    images: [{ url: "/images/hero-portrait.jpg", alt: "Bridal and salon makeup from KAVÉRA in Valliyur" }],
   },
   twitter: {
     card: "summary_large_image",

@@ -62,7 +62,7 @@ const jsonLd = {
       "@id": `${siteUrl}/#jewellery`,
       name: `${studio.name} imitation jewellery`,
       description:
-        "Imitation jewellery sale and rental, a separate business shown on the Kaldhar website, based in Valliyur.",
+        "Imitation jewellery sale and rental, a separate business shown on the KAVÉRA website, based in Valliyur.",
       url: `${siteUrl}/#jewellery`,
       email: studio.email,
       address: {
@@ -133,7 +133,7 @@ export default function Home() {
               <Image
                 className="hero-photo"
                 src="/images/hero-portrait.jpg"
-                alt="Salon makeup look with soft glam and loose dark waves, from Kaldhar in Valliyur"
+                alt="Salon makeup look with soft glam and loose dark waves, from KAVÉRA in Valliyur"
                 fill
                 priority
                 sizes="(max-width: 900px) 100vw, 46vw"
@@ -190,7 +190,7 @@ export default function Home() {
             <figure className="about-photo reveal">
               <Image
                 src="/images/bridal-look.jpg"
-                alt="Bridal makeup portrait with a gold maang tikka and a rose lip, from Kaldhar"
+                alt="Bridal makeup portrait with a gold maang tikka and a rose lip, from KAVÉRA"
                 fill
                 sizes="(max-width: 900px) 100vw, 50vw"
               />
@@ -345,7 +345,7 @@ export default function Home() {
               <div className="visit-photo">
                 <Image
                   src="/images/bridal-look.jpg"
-                  alt="Bridal makeup portrait with a gold maang tikka and a rose lip, from Kaldhar"
+                  alt="Bridal makeup portrait with a gold maang tikka and a rose lip, from KAVÉRA"
                   fill
                   sizes="(max-width: 900px) 100vw, 40vw"
                 />

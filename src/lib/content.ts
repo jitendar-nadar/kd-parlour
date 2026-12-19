@@ -1,6 +1,6 @@
 /** Studio copy, prices, and contact details. Change these before publishing. */
 export const studio = {
-  name: "Kaldhar",
+  name: "KAVÉRA",
   mark: "Ka",
   tagline: "Signature beauty studio",
   owner: "Kalaiarasi",
@@ -144,9 +144,9 @@ export const jewellery: JewelleryItem[] = [
 
 export const faqs = [
   {
-    question: "Where is Kaldhar based?",
+    question: "Where is KAVÉRA based?",
     answer:
-      "Kaldhar is based in Valliyur, Tamil Nadu, and takes salon, makeup, and bridal bookings across Tirunelveli district and surrounding areas.",
+      "KAVÉRA is based in Valliyur, Tamil Nadu, and takes salon, makeup, and bridal bookings across Tirunelveli district and surrounding areas.",
   },
   {
     question: "Do you offer bridal makeup and salon services?",
@@ -218,7 +218,7 @@ export const quotes = [
 export const gallery = [
   {
     src: "/images/hero-portrait.jpg",
-    alt: "Salon makeup look with soft glam and loose dark waves, from Kaldhar in Valliyur",
+    alt: "Salon makeup look with soft glam and loose dark waves, from KAVÉRA in Valliyur",
     caption: "Soft glam",
     ratio: "3 / 4",
   },
@@ -236,7 +236,7 @@ export const gallery = [
   },
   {
     src: "/images/bridal-look.jpg",
-    alt: "Bridal makeup portrait with a gold maang tikka and a rose lip, from Kaldhar",
+    alt: "Bridal makeup portrait with a gold maang tikka and a rose lip, from KAVÉRA",
     caption: "Bridal",
     ratio: "3 / 4",
   },
@@ -254,7 +254,7 @@ export const gallery = [
   },
   {
     src: "/images/parlour-interior.jpg",
-    alt: "Salon interior with blush velvet chairs and brass mirrors at Kaldhar in Valliyur",
+    alt: "Salon interior with blush velvet chairs and brass mirrors at KAVÉRA in Valliyur",
     caption: "The room",
     ratio: "16 / 9",
   },
