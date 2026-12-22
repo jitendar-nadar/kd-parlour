@@ -7,8 +7,8 @@ export const studio = {
   place: "Valliyur, Tamil Nadu",
   area: "Tirunelveli district and surrounding areas",
   established: "2026",
-  phoneDisplay: "+91 90000 00000",
-  phoneTel: "+919000000000",
+  phoneDisplay: "+91 98941 90755",
+  phoneTel: "+919894190755",
   email: "kalai@gmail.com",
   /**
    * WhatsApp number, digits only, with country code.
@@ -16,7 +16,7 @@ export const studio = {
    */
   whatsapp: "",
   address: ["Valliyur", "Tamil Nadu"],
-  mapNote: "Based in Valliyur. Salon services, bridal makeup, and the earlier beauty work across Tirunelveli district and surrounding areas. Imitation jewellery sale and rental are a separate business, shown on this site.",
+  mapNote: "A ladies salon based in Valliyur. Salon services, bridal makeup, and the earlier beauty work across Tirunelveli district and surrounding areas. Imitation jewellery sale and rental are a separate business, shown on this site.",
   hours: [
     { days: "Tuesday – Friday", time: "10:00 – 20:00" },
     { days: "Saturday – Sunday", time: "09:00 – 20:00" },
@@ -144,9 +144,14 @@ export const jewellery: JewelleryItem[] = [
 
 export const faqs = [
   {
+    question: "Is KAVÉRA a ladies salon?",
+    answer:
+      "Yes. KAVÉRA is a ladies salon. Salon services, makeup, and bridal bookings are for women.",
+  },
+  {
     question: "Where is KAVÉRA based?",
     answer:
-      "KAVÉRA is based in Valliyur, Tamil Nadu, and takes salon, makeup, and bridal bookings across Tirunelveli district and surrounding areas.",
+      "KAVÉRA is a ladies salon based in Valliyur, Tamil Nadu, and takes salon, makeup, and bridal bookings across Tirunelveli district and surrounding areas.",
   },
   {
     question: "Do you offer bridal makeup and salon services?",
@@ -202,15 +207,15 @@ export const packages = [
 
 export const quotes = [
   {
-    text: "The lip from the trial was the lip on the wedding morning. That is rarer than it should be.",
+    text: "The bridal trial was at home, and the wedding-morning lip was the same. That is rarer than it should be.",
     name: "Meera S.",
   },
   {
-    text: "They talked me out of going lighter. The colour still looks like my hair.",
+    text: "The sitting was at our house. The colour still looks like my own hair.",
     name: "Ananya K.",
   },
   {
-    text: "Threading and a facial, and I was out in an hour. The room stays calm, even on a Saturday.",
+    text: "Threading and a facial at home, finished in an hour. No shop visit, even on a Saturday.",
     name: "Riya D.",
   },
 ];

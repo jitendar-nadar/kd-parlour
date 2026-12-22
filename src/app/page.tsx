@@ -108,12 +108,13 @@ export default function Home() {
               </span>
             </h1>
             <p className="place-line rise d2">
-              {studio.place} · Est. {studio.established}
+              Ladies salon · {studio.place} · Est. {studio.established}
             </p>
             <p className="lede rise d2">
-              Bridal makeup, salon services, normal makeup, and makeovers from Valliyur, across{" "}
-              {studio.area}. Facials, hair, mehendi, nails, and brows are still on the menu. Imitation
-              jewellery sale and rental are a separate business, shown on this site.
+              A ladies salon for bridal makeup, normal makeup, makeovers, and salon services from
+              Valliyur, across {studio.area}. Facials, hair, mehendi, nails, and brows are still on
+              the menu. Imitation jewellery sale and rental are a separate business, shown on this
+              site.
             </p>
             <div className="hero-actions rise d3">
               <a className="btn" href="#visit">
@@ -162,11 +163,11 @@ export default function Home() {
           <div className="shell about">
             <div className="reveal">
               <p className="kicker">01 — About</p>
-              <h2>Salon services and bridal makeup from Valliyur.</h2>
+              <h2>A ladies salon for makeup and bridal work from Valliyur.</h2>
               <p className="lede">
-                {studio.name} is {studio.owner}&apos;s beauty studio based in {studio.place}, started
-                in {studio.established}. Bridal makeup, normal makeup, and makeovers are booked across{" "}
-                {studio.area}.
+                {studio.name} is {studio.owner}&apos;s ladies salon based in {studio.place}, started
+                in {studio.established}. Salon services, bridal makeup, normal makeup, and makeovers
+                are booked for women across {studio.area}.
               </p>
               <p className="lede second">
                 Facials, hair, mehendi, nails, and brows remain available as salon services. Imitation
