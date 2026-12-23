@@ -9,7 +9,7 @@ export const studio = {
   established: "2026",
   phoneDisplay: "+91 98941 90755",
   phoneTel: "+919894190755",
-  email: "kalai@gmail.com",
+  email: "ka.velu1990@gmail.com",
   /**
    * WhatsApp number, digits only, with country code.
    * Example: "919000000000". Leave blank to hide the WhatsApp button.
