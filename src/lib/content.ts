@@ -15,6 +15,11 @@ export const studio = {
    * Example: "919000000000". Leave blank to hide the WhatsApp button.
    */
   whatsapp: "",
+  /**
+   * Customer shop for branded beauty products.
+   * Set NEXT_PUBLIC_SHOP_URL when the shop is published.
+   */
+  shopUrl: process.env.NEXT_PUBLIC_SHOP_URL?.replace(/\/$/, "") || "http://127.0.0.1:3000",
   address: ["Valliyur", "Tamil Nadu"],
   mapNote: "A ladies salon based in Valliyur. Salon services, bridal makeup, and the earlier beauty work across Tirunelveli district and surrounding areas. Imitation jewellery sale and rental are a separate business, shown on this site.",
   hours: [

@@ -4,6 +4,8 @@ A Next.js site for KD Parlour, a beauty studio in Bandra West.
 
 Prices, address, phone, and the WhatsApp number live in `src/lib/content.ts`. Replace the sample contact details before publishing.
 
+The Shop links open the customer product shop. Locally that is `http://127.0.0.1:3000`. Set `NEXT_PUBLIC_SHOP_URL` to the live shop address before publishing.
+
 ## Run
 
 ```bash

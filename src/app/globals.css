@@ -1188,6 +1188,7 @@ address {
   line-height: 0.8;
   -webkit-text-stroke: 1px rgba(28, 20, 18, 0.18);
   user-select: none;
+  pointer-events: none;
 }
 
 .legal {

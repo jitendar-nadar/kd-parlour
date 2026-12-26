@@ -9,6 +9,7 @@ const links = [
   ["Jewellery", "#jewellery"],
   ["Gallery", "#gallery"],
   ["Visit", "#visit"],
+  ["Shop", studio.shopUrl],
 ] as const;
 
 export function Nav() {

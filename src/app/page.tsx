@@ -123,6 +123,9 @@ export default function Home() {
               <a className="btn ghost" href="#menu">
                 See the menu
               </a>
+              <a className="btn ghost" href={studio.shopUrl}>
+                Shop products
+              </a>
             </div>
             <a className="scroll-hint rise d3" href="#atelier">
               Scroll
@@ -372,6 +375,7 @@ export default function Home() {
                 <p className="visit-links">
                   <a href={`tel:${studio.phoneTel}`}>{studio.phoneDisplay}</a>
                   <a href={`mailto:${studio.email}`}>{studio.email}</a>
+                  <a href={studio.shopUrl}>Shop beauty products</a>
                 </p>
               </div>
             </aside>
@@ -398,6 +402,7 @@ export default function Home() {
             <a href="#jewellery">Jewellery</a>
             <a href="#gallery">Gallery</a>
             <a href="#visit">Visit</a>
+            <a href={studio.shopUrl}>Shop products</a>
           </nav>
         </div>
         <p className="watermark">{studio.name}</p>
