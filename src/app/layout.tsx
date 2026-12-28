@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
-import { seoDescription, seoTitle, siteUrl } from "@/lib/seo";
+import { seoDescription, seoKeywords, seoTitle, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
 const display = Cormorant_Garamond({
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: seoTitle,
   description: seoDescription,
+  keywords: seoKeywords,
   applicationName: "KAVÉRA",
   authors: [{ name: "Kalaiarasi" }],
   creator: "Kalaiarasi",

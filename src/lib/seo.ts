@@ -15,7 +15,15 @@ function publicSiteUrl() {
 
 export const siteUrl = publicSiteUrl();
 
-export const seoTitle = "Ladies Salon, Bridal Makeup & Imitation Jewellery in Valliyur | KAVÉRA";
+export const seoTitle = "Kalaiarasi Parlour in Valliyur | KAVÉRA";
 
 export const seoDescription =
-  "KAVÉRA is a ladies salon offering bridal makeup, salon services, and imitation jewellery sale and rental from Valliyur, across Tirunelveli district and surrounding areas.";
+  "Kalaiarasi's parlour in Valliyur is KAVÉRA, a ladies salon for bridal makeup, salon services, and imitation jewellery across Tirunelveli district.";
+
+export const seoKeywords = [
+  "Kalaiarasi parlour",
+  "Kalaiarasi beauty parlour Valliyur",
+  "ladies salon Valliyur",
+  "bridal makeup Valliyur",
+  "KAVÉRA",
+];

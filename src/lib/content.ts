@@ -21,7 +21,7 @@ export const studio = {
    */
   shopUrl: process.env.NEXT_PUBLIC_SHOP_URL?.replace(/\/$/, "") || "http://127.0.0.1:3000",
   address: ["Valliyur", "Tamil Nadu"],
-  mapNote: "A ladies salon based in Valliyur. Salon services, bridal makeup, and the earlier beauty work across Tirunelveli district and surrounding areas. Imitation jewellery sale and rental are a separate business, shown on this site.",
+  mapNote: "Kalaiarasi's parlour, based in Valliyur. Salon services, bridal makeup, and the earlier beauty work across Tirunelveli district and surrounding areas. Imitation jewellery sale and rental are a separate business, shown on this site.",
   hours: [
     { days: "Tuesday – Friday", time: "10:00 – 20:00" },
     { days: "Saturday – Sunday", time: "09:00 – 20:00" },
@@ -149,6 +149,11 @@ export const jewellery: JewelleryItem[] = [
 
 export const faqs = [
   {
+    question: "Is KAVÉRA Kalaiarasi's parlour?",
+    answer:
+      "Yes. KAVÉRA is Kalaiarasi's ladies parlour in Valliyur. Bridal makeup, salon services, and imitation jewellery are booked from here across Tirunelveli district and surrounding areas.",
+  },
+  {
     question: "Is KAVÉRA a ladies salon?",
     answer:
       "Yes. KAVÉRA is a ladies salon. Salon services, makeup, and bridal bookings are for women.",
@@ -156,7 +161,7 @@ export const faqs = [
   {
     question: "Where is KAVÉRA based?",
     answer:
-      "KAVÉRA is a ladies salon based in Valliyur, Tamil Nadu, and takes salon, makeup, and bridal bookings across Tirunelveli district and surrounding areas.",
+      "KAVÉRA is Kalaiarasi's parlour in Valliyur, Tamil Nadu, and takes salon, makeup, and bridal bookings across Tirunelveli district and surrounding areas.",
   },
   {
     question: "Do you offer bridal makeup and salon services?",

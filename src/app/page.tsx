@@ -13,11 +13,13 @@ const jsonLd = {
       "@type": "BeautySalon",
       "@id": `${siteUrl}/#salon`,
       name: studio.name,
+      alternateName: ["Kalaiarasi parlour", "Kalaiarasi's parlour"],
       description: seoDescription,
       url: siteUrl,
       image: `${siteUrl}/images/hero-portrait.jpg`,
       email: studio.email,
-      founder: studio.owner,
+      telephone: studio.phoneTel,
+      founder: { "@type": "Person", name: studio.owner },
       address: {
         "@type": "PostalAddress",
         addressLocality: "Valliyur",
@@ -74,6 +76,13 @@ const jsonLd = {
       areaServed: { "@type": "AdministrativeArea", name: "Tirunelveli district" },
     },
     {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      name: studio.name,
+      alternateName: ["Kalaiarasi parlour", "Kalaiarasi's parlour"],
+      url: siteUrl,
+    },
+    {
       "@type": "FAQPage",
       "@id": `${siteUrl}/#faq`,
       mainEntity: faqs.map((item) => ({
@@ -108,12 +117,12 @@ export default function Home() {
               </span>
             </h1>
             <p className="place-line rise d2">
-              Ladies salon · {studio.place} · Est. {studio.established}
+              Kalaiarasi&apos;s parlour · Ladies salon · {studio.place} · Est. {studio.established}
             </p>
             <p className="lede rise d2">
-              A ladies salon for bridal makeup, normal makeup, makeovers, and salon services from
-              Valliyur, across {studio.area}. Facials, hair, mehendi, nails, and brows are still on
-              the menu. Imitation jewellery sale and rental are a separate business, shown on this
+              Kalaiarasi&apos;s parlour in Valliyur for bridal makeup, normal makeup, makeovers, and
+              salon services, across {studio.area}. Facials, hair, mehendi, nails, and brows are still
+              on the menu. Imitation jewellery sale and rental are a separate business, shown on this
               site.
             </p>
             <div className="hero-actions rise d3">
@@ -137,7 +146,7 @@ export default function Home() {
               <Image
                 className="hero-photo"
                 src="/images/hero-portrait.jpg"
-                alt="Salon makeup look with soft glam and loose dark waves, from KAVÉRA in Valliyur"
+                alt="Bridal makeup from Kalaiarasi's parlour, KAVÉRA in Valliyur"
                 fill
                 priority
                 sizes="(max-width: 900px) 100vw, 46vw"
@@ -166,9 +175,9 @@ export default function Home() {
           <div className="shell about">
             <div className="reveal">
               <p className="kicker">01 — About</p>
-              <h2>A ladies salon for makeup and bridal work from Valliyur.</h2>
+              <h2>Kalaiarasi&apos;s parlour for makeup and bridal work in Valliyur.</h2>
               <p className="lede">
-                {studio.name} is {studio.owner}&apos;s ladies salon based in {studio.place}, started
+                {studio.name} is {studio.owner}&apos;s ladies parlour based in {studio.place}, started
                 in {studio.established}. Salon services, bridal makeup, normal makeup, and makeovers
                 are booked for women across {studio.area}.
               </p>
